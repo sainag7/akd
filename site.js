@@ -45,4 +45,15 @@
     </div>`;
 
   document.querySelectorAll("[data-days]").forEach((el) => { el.textContent = D.daysUntil(); });
+
+  // Partner stamps, on the Partners page and the home page
+  document.querySelectorAll("[data-partners]").forEach((el) => {
+    el.innerHTML = (D.partners || []).map((p) => `
+      <a class="partner stamp-frame" href="${p.url}">
+        <span class="inner">
+          ${p.logo ? `<img src="assets/partners/${p.logo}" alt="${p.name}">` : `<span class="word">${p.name}</span>`}
+          <span class="tag">AKD 30.0 partner</span>
+        </span>
+      </a>`).join("");
+  });
 })();

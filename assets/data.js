@@ -5,6 +5,11 @@ window.AKD = {
   dateLabel: "February 20, 2027",
   venue: "John H. Gattis–Wendell Tabb Theater",
   instagram: "https://www.instagram.com/uncakd/",
+  // Partners, shown on partners.html and the home page in this order. logo is a file in assets/partners/;
+  // leave it null and the name is shown as a stamped wordmark instead.
+  partners: [
+    { name: "Celsius", url: "https://www.celsius.com/", logo: "celsius.svg" }
+  ],
   // From the "Applications are live" post. Deadlines are 11:59 PM Eastern.
   apply: {
     fusion: "OneLegends",
