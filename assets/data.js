@@ -8,8 +8,15 @@ window.AKD = {
   // Partners, shown on partners.html and the home page in this order. logo is a file in assets/partners/;
   // leave it null and the name is shown as a stamped wordmark instead.
   partners: [
-    { name: "Celsius", url: "https://www.celsius.com/", logo: "celsius.svg" }
+    { name: "Celsius", url: "https://www.celsius.com/", logo: "celsius.svg" },
+    { name: "Liquid I.V.", url: "https://www.liquid-iv.com/", logo: "liquid-iv.svg" },
+    { name: "Roots Natural Kitchen", url: "https://www.rootsnaturalkitchen.com/", logo: "roots.svg" },
+    { name: "Spicy 9", url: "http://www.spicy9chapelhill.com/", logo: "spicy9.png" },
+    { name: "Harris Teeter", url: "https://www.harristeeter.com/", logo: "harris-teeter.svg" }
   ],
+  // The organization AKD donates part of its proceeds to. Set name (and url, logo) once it's chosen;
+  // while name is null the card reads "To be announced".
+  charity: { name: null, url: null, logo: null },
   // From the "Applications are live" post. Deadlines are 11:59 PM Eastern.
   apply: {
     fusion: "OneLegends",

@@ -116,7 +116,9 @@ h2 { margin: 0 0 30px; font-size: clamp(34px, 7.4vw, 108px); }
 .partner:hover { transform: rotate(0) translateY(-4px); }
 .partner .inner { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 18px; border: 2px solid var(--ink); text-align: center; }
 .partner .word { font-family: var(--display); font-size: clamp(36px, 3.6vw, 48px); line-height: 1; text-transform: uppercase; letter-spacing: .04em; }
-.partner img { width: 78%; max-height: 55%; object-fit: contain; }
+.partner img { width: 78%; max-height: 55%; object-fit: contain; mix-blend-mode: multiply; }
+.partner.charity .inner { border-style: dashed; }
+.partner.charity .word { font-size: clamp(26px, 2.6vw, 34px); }
 .partner .tag { font-size: 13px; letter-spacing: .1em; text-transform: uppercase; color: var(--air-red); }
 
 /* ---------- Footer ---------- */

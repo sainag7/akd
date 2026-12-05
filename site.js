@@ -47,13 +47,20 @@
   document.querySelectorAll("[data-days]").forEach((el) => { el.textContent = D.daysUntil(); });
 
   // Partner stamps, on the Partners page and the home page
-  document.querySelectorAll("[data-partners]").forEach((el) => {
-    el.innerHTML = (D.partners || []).map((p) => `
-      <a class="partner stamp-frame" href="${p.url}">
+  // plus the charity card, which reads "To be announced" until AKD.charity.name is set
+  const stamp = (p, tag, extra = "") => {
+    const tagName = p.url ? "a" : "div";
+    return `
+      <${tagName} class="partner stamp-frame${extra}"${p.url ? ` href="${p.url}"` : ""}>
         <span class="inner">
           ${p.logo ? `<img src="assets/partners/${p.logo}" alt="${p.name}">` : `<span class="word">${p.name}</span>`}
-          <span class="tag">AKD 30.0 partner</span>
+          <span class="tag">${tag}</span>
         </span>
-      </a>`).join("");
+      </${tagName}>`;
+  };
+  document.querySelectorAll("[data-partners]").forEach((el) => {
+    const c = D.charity || {};
+    el.innerHTML = (D.partners || []).map((p) => stamp(p, "AKD 30.0 partner")).join("") +
+      (D.charity ? stamp(c.name ? c : { name: "To be announced" }, "Giving back: part of our proceeds", " charity") : "");
   });
 })();
